@@ -1,0 +1,11 @@
+Image,True Digit,Prediction,Confidence (%),Top-2,Top-3,Correct?
+deneme_1.jpeg,0,0,100.00,6 (0.0%),9 (0.0%),YES ✅
+deneme_2.jpeg,1,1,99.99,7 (0.0%),4 (0.0%),YES ✅
+deneme_3.jpeg,2,2,90.81,7 (4.7%),1 (2.3%),YES ✅
+deneme_4.jpeg,3,3,100.00,5 (0.0%),8 (0.0%),YES ✅
+deneme_5.jpeg,4,4,99.47,9 (0.2%),7 (0.1%),YES ✅
+deneme_6.jpeg,5,5,100.00,3 (0.0%),6 (0.0%),YES ✅
+deneme_7.jpeg,6,6,99.97,5 (0.0%),8 (0.0%),YES ✅
+deneme_8.jpeg,7,7,99.87,2 (0.1%),1 (0.0%),YES ✅
+deneme_9.jpeg,8,8,99.99,9 (0.0%),3 (0.0%),YES ✅
+deneme_10.jpeg,9,9,99.66,8 (0.1%),4 (0.1%),YES ✅
